@@ -1,236 +1,484 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Winícius Souza - Portfolio</title>
-    <!-- Adicione os links para os arquivos CSS do Bootstrap -->
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-    <!-- Adicione o link para sua folha de estilo personalizada -->
-    <link rel="stylesheet" href="assents/seu-estilo.css">
-    <!-- Adicione o link para a biblioteca FontAwesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha384-6GKm5O6l5z47WBm8wcrp6MvYY9GGBvXRkE6h4SspO+6ay+7v/yz3y9l4Qd+iJ8p/I" crossorigin="anonymous">
-
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#090711">
+<title>João Winicius · Engenheiro de Software</title>
+<meta name="description" content="Explore a trajetória de João Winicius, engenheiro de software no PagBank em Cabedelo, e seus projetos de backend, dados e inteligência artificial.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MiA0MyIgZmlsbD0iI2ZmZmFmNyI+PHBhdGggZD0iTTExIDVoMjFsLTYgMjVjLTEuNDUgNi00LjEgOC4yLTEwLjIgOC4ySDBsMi4xLThoMTIuNGMyLjMgMCAzLjUtLjYgNC4yLTMuNUwyMiAxM0g5WiIvPjxwYXRoIGQ9Ik0zNSA1aDhsMS41IDIwTDU2IDVoNi41bDEuMiAyMC4yTDc0IDVoOEw2NCAzOC4yaC03LjJMNTUgMTkuNiA0NCAzOC4yaC03LjJaIi8+PHBhdGggZmlsbD0iI0ZGQkQ4OCIgZD0iTTExIDVoMTZsLTEuNyA4SDlaIi8+PC9zdmc+Cg==">
+<link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Barra de navegação -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <div class="container">
-            <ul class="navbar-nav ml-auto">
-                <li class="nav-item">
-                    <a class="nav-link" href="https://www.linkedin.com/in/winicius-souza-7a3997222/" target="_blank"><i class="fab fa-linkedin"></i></a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="https://github.com/winicius2003" target="_blank"><i class="fab fa-github"></i></a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="https://www.instagram.com/seu-instagram" target="_blank"><i class="fab fa-instagram"></i></a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="jwinicius.souza@gmail.com"><i class="far fa-envelope"></i></a>
-                </li>
-            </ul>
-        </div>
-    </nav>
-
-    <!-- Seção de cabeçalho -->
-    <header class="header-hero">
-        <div class="container">
-            <img src="assents/img/wini.jpg" alt="Winícius Souza" class="img-fluid">
-            <h1 class="display-4" style="color: white;">Winícius Souza</h1>
-            <p class="lead" id="quem-sou-eu">Bem-vindo ao meu portfólio. Aqui você verá um pouco do meu trabalho como desenvolvedor de software.</p>
-        </div>
-    </header>
-    <header class="header-fixed">
-        <div class="container">
-            <div class="header-content">
-                <a href="index.html" class="nav-link">Home</a>
-                <a href="#expandir-quem-sou-eu" class="nav-link">Sobre</a>
-                <a href="#projects" class="nav-link">Projetos</a>
-                <a href="#contact" class="nav-link">Contato</a>
-            </div>
-        </div>
-    </header>
-    <!-- Seção "Quem Sou Eu" (Expansível) -->
-    <section class="py-5" id="expandir-quem-sou-eu">
-        <div class="container">
-            <h2 style="color: black;">Quem Sou Eu</h2>
-            <p>Olá, sou Winicius, natural de João Pessoa, Paraíba. Minha jornada na programação começou em 2017 como uma simples curiosidade, que rapidamente se transformou em uma paixão. Em 2023, iniciei minha graduação em Análise e Desenvolvimento de Sistemas. Meu foco é o desenvolvimento back-end, onde construo sistemas sólidos e eficientes nos bastidores. A programação é minha maneira de criar o futuro com linhas de código. Estou empolgado para continuar minha jornada como desenvolvedor back-end, resolvendo desafios e impulsionando a inovação.</p>
-        </div>
-    </section>
-
-    <!-- Seção de imagens redirecionáveis -->
-<!-- Seção Projetos -->
-<!-- Seção Projetos -->
-<section id="projects">
-    <div class="container">
-        <h2 style="color: black;">Projetos</h2>
-        <div id="project-carousel" class="carousel slide" data-ride="carousel" data-interval="false">
-            <!-- Itens do carrossel -->
-            <div class="carousel-inner">
-                <div class="carousel-item active">
-                    <div class="row">
-                        <div class="col-md-4 mb-4">
-                            <a href="pagina1.html">
-                                <img src="assents/img/cb.jpg" alt="Projeto 1" class="img-fluid">
-                            </a>
-                        </div>
-                        <div class="col-md-4 mb-4">
-                            <a href="pagina2.html">
-                                <img src="assents/img/rf.jpg" alt="Projeto 2" class="img-fluid">
-                            </a>
-                        </div>
-                        <div class="col-md-4 mb-4">
-                            <a href="pagina3.html">
-                                <img src="assents/img/pf.jpg" alt="Projeto 3" class="img-fluid">
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="carousel-item">
-                    <div class="row">
-                        <div class="col-md-4 mb-4">
-                            <a href="pagina4.html">
-                                <img src="assents/img/ws.png" alt="Projeto 4" class="img-fluid">
-                            </a>
-                        </div>
-                        <div class="col-md-4 mb-4">
-                            <a href="pagina5.html">
-                                <img src="assents/img/cr.jpg" alt="Projeto 5" class="img-fluid">
-                            </a>
-                        </div>
-                        <div class="col-md-4 mb-4">
-                            <a href="pagina5.html">
-                                <img src="assents/img/cr.jpg" alt="Projeto 5" class="img-fluid">
-                            </a>
-                        </div>                        
-                    </div>
-                </div>
-            </div>
-
-            <!-- Setas de navegação personalizadas -->
-            <a class="carousel-control-prev" href="#project-carousel" role="button" data-slide="prev">
-                <span class="carousel-control-prev-icon custom-prev-icon"></span>
-                <span class="sr-only">Anterior</span>
-            </a>
-            <a class="carousel-control-next" href="#project-carousel" role="button" data-slide="next">
-                <span class="carousel-control-next-icon custom-next-icon"></span>
-                <span class="sr-only">Próximo</span>
-            </a>
-        </div>
-    </div>
-</section>
-
-
-
-    <!-- Seção de habilidades -->
-    <section class="py-5">
-        <div class="container">
-            <h2>Habilidades</h2>
-            
-            <div class="row skills-container">
-                <div class="col-md-4">
-                    <img src="assents/img/pt.png" alt="Python Icon" class="skill-icon">
-                    <!-- Adicione sua descrição de habilidades Python aqui -->
-                </div>
-
-                <div class="col-md-4">
-                    <img src="assents/img/java.png" alt="HTML/JS/CSS Icon" class="skill-icon">
-                    <!-- Adicione sua descrição de habilidades HTML/JS/CSS aqui -->
-                </div>
-                <div class="col-md-4">
-                    <img src="assents/img/php.png" alt="HTML/JS/CSS Icon" class="skill-icon">
-                    <!-- Adicione sua descrição de habilidades HTML/JS/CSS aqui -->
-                </div>
-                <div class="col-md-4">
-                    <img src="assents/img/react.png" alt="HTML/JS/CSS Icon" class="skill-icon">
-                    <!-- Adicione sua descrição de habilidades HTML/JS/CSS aqui -->
-                </div>
-                <div class="col-md-4">
-                    <img src="assents/img/js.png" alt="HTML/JS/CSS Icon" class="skill-icon">
-                    <!-- Adicione sua descrição de habilidades HTML/JS/CSS aqui -->
-                </div>
-                
-                <div class="col-md-4">
-                    <img src="assents/img/html-5.png" alt="HTML/JS/CSS Icon" class="skill-icon">
-                    <!-- Adicione sua descrição de habilidades HTML/JS/CSS aqui -->
-                </div>
-
-                <div class="col-md-4">
-                    <img src="assents/img/css.png" alt="HTML/JS/CSS Icon" class="skill-icon">
-                    <!-- Adicione sua descrição de habilidades HTML/JS/CSS aqui -->
-
-                </div>
-                <div class="col-md-4">
-                    <img src="assents/img/git.png" alt="HTML/JS/CSS Icon" class="skill-icon">
-                    <!-- Adicione sua descrição de habilidades HTML/JS/CSS aqui -->
-                </div>
-
-                <div class="col-md-4">
-                    <img src="assents/img/sql.png" alt="SQL Icon" class="skill-icon">
-                    <!-- Adicione sua descrição de habilidades SQL aqui -->
-                </div>
-            </div>
-        </div>
-    </section>
-        <!-- Chat Box -->
-    <div id="chatBox">
-        <div id="chatHeader">
-            Chat
-            <span id="chatMinimize" onclick="toggleChat()">-</span>
-        </div>
-        <div id="chatContent">
-            <div id="chatMessages"></div>
-            <input type="text" id="chatInput" placeholder="Digite sua mensagem..." onkeypress="checkEnter(event)">
-        </div>
-    </div>
-
-<!-- Chat Minimized Icon -->
-    <div id="chatMinimized" onclick="toggleChat()">Chat</div>
-
- <!-- Rodapé -->
-<footer class="footer bg-dark text-white py-4">
-    <div class="container">
-        <div class="row">
-            <div class="col-md-6">
-                <h5>Navegação</h5>
-                <ul class="list-unstyled">
-                    <li><a href="#expandir-quem-sou-eu" class="nav-link text-white">Sobre</a></li>
-                    <li><a href="#projects" class="nav-link text-white">Projetos</a></li>
-                    <li><a href="#contact" class="nav-link text-white">Contato</a></li>
-                </ul>
-            </div>
-            <div class="col-md-6">
-                <h5>Contato</h5>
-                <ul class="list-unstyled">
-                    <li><a href="https://www.linkedin.com/seu-linkedin" target="_blank" class="text-white"><i class="fab fa-linkedin"></i> LinkedIn</a></li>
-                    <li><a href="https://github.com/seu-github" target="_blank" class="text-white"><i class="fab fa-github"></i> GitHub</a></li>
-                    <li><a href="https://www.instagram.com/seu-instagram" target="_blank" class="text-white"><i class="fab fa-instagram"></i> Instagram</a></li>
-                </ul>
-                <form action="mailto:seu-email@gmail.com" method="post" enctype="text/plain">
-                    <div class="form-group">
-                        <label for="email">Envie um e-mail:</label>
-                        <input type="email" class="form-control" id="email" name="email" placeholder="Seu e-mail">
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Mensagem:</label>
-                        <textarea class="form-control" id="message" name="message" rows="3" placeholder="Sua mensagem"></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Enviar</button>
-                </form>
-            </div>
-        </div>
-        <div class="text-center mt-3">
-            <p>&copy; 2024 Winícius Souza. Todos os direitos reservados.</p>
-        </div>
-    </div>
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="rocket" viewBox="0 0 24 24"><path d="M7 14c2-6 7.5-12 15-12 0 7.5-6 13-12 15zM8 11H3l-2 4 6-1m6 2v5l-4 2 1-6M6 18l-3 3m1-4-2 1m5 2-1 2"/><circle cx="15.8" cy="8.2" r="2.1"/></symbol>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M2 18V6q0-2 2-2h5l2.5 3H20q2 0 2 2v9q0 2-2 2H4q-2 0-2-2Zm0-8h20"/></symbol>
+<symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.58.1.78-.25.78-.55v-2.14c-3.2.7-3.87-1.36-3.87-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.71.07-.7.07-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.11-.29-.5-1.46.12-3.05 0 0 .96-.31 3.16 1.18a11.1 11.1 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .3.21.66.79.55A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+<symbol id="replay" viewBox="0 0 24 24"><path d="M3 4v6h6M3.4 10a9 9 0 1 1 1.4 7.4"/></symbol>
+<symbol id="loc" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="fullscreen" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+<symbol id="exitfull" viewBox="0 0 24 24"><path d="M9 3v6H3m12-6v6h6m-6 12v-6h6M9 21v-6H3"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="burger" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M9 18h13"/></symbol>
+<symbol id="target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 1v5m0 12v5m11-11h-5M6 12H1"/></symbol>
+<symbol id="orbit" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.8"/><path d="M14 4.5C18.1 2.3 21 2 22 3.3c1.6 2.1-2 7.8-7.6 12.3S3 22.8 1.7 20.5c-.9-1.6.1-4.2 2.6-7"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="home" viewBox="0 0 24 24"><path d="m3 10 9-8 9 8v11h-6v-7H9v7H3Z"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/></symbol>
+<symbol id="linkedin" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2ZM8.1 19H5V9.5h3.1ZM6.55 8.15a1.8 1.8 0 1 1 0-3.6 1.8 1.8 0 1 1 0 3.6ZM19.2 19h-3.1v-4.6c0-1.1 0-2.45-1.54-2.45s-1.79 1.17-1.79 2.38V19h-3.1V9.5h2.96v1.29h.04a3.26 3.26 0 0 1 2.92-1.55c3.13 0 3.61 1.97 3.61 4.57Z"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="m7 4 12 8-12 8Z"/></symbol>
+</svg>
+<div id="universe" aria-hidden="true"><div id="sky"></div><canvas id="stars"></canvas></div>
+<div id="app">
+<header>
+ <button id="logo" data-go="home" data-label="home"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MiA0MyIgZmlsbD0iI2ZmZmFmNyI+PHBhdGggZD0iTTExIDVoMjFsLTYgMjVjLTEuNDUgNi00LjEgOC4yLTEwLjIgOC4ySDBsMi4xLThoMTIuNGMyLjMgMCAzLjUtLjYgNC4yLTMuNUwyMiAxM0g5WiIvPjxwYXRoIGQ9Ik0zNSA1aDhsMS41IDIwTDU2IDVoNi41bDEuMiAyMC4yTDc0IDVoOEw2NCAzOC4yaC03LjJMNTUgMTkuNiA0NCAzOC4yaC03LjJaIi8+PHBhdGggZmlsbD0iI0ZGQkQ4OCIgZD0iTTExIDVoMTZsLTEuNyA4SDlaIi8+PC9zdmc+Cg==" width="72" height="42" alt="JW"></button>
+ <nav id="nav" data-label="navigation">
+  <button data-go="home" data-t="home" aria-current="page">Início</button>
+  <button data-go="career" data-t="career">Trajetória</button>
+  <button data-go="projects" data-t="projects">Projetos</button>
+  <button data-go="skills" data-t="skills">Habilidades</button>
+  <button data-go="contact" data-t="contact">Contato</button>
+ </nav>
+ <div class="tools">
+  <button id="sound" aria-pressed="false" data-label="soundOn"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></button>
+  <span class="sep"></span>
+  <div class="lang" role="group" aria-label="Idioma / Language"><button lang="pt" data-l="pt" aria-label="Português" aria-pressed="true">PT</button><span>/</span><button lang="en" data-l="en" aria-label="English" aria-pressed="false">EN</button></div>
+  <button id="menu" aria-expanded="false" aria-controls="nav" data-label="menu"><svg><use href="#burger"/></svg></button>
+ </div>
+</header>
+<main id="main">
+ <section id="intro" aria-labelledby="name">
+  <div id="portrait">
+   <div class="halo"></div>
+   <canvas id="geometry" aria-hidden="true"></canvas>
+   <canvas id="face" role="img" data-label="alt"></canvas>
+   <canvas id="sparks" aria-hidden="true"></canvas>
+   <button id="repeat" class="circle" data-label="replay"><svg><use href="#replay"/></svg></button>
+  </div>
+  <div class="introtext">
+   <div class="eyebrow" data-t="role">Engenheiro de software</div>
+   <h1 id="name">João <br>Winicius<span>.</span></h1>
+   <p data-t="bio">Desenvolvo sistemas distribuídos no PagBank. Nos meus projetos, exploro agentes de IA e modelos locais.</p>
+   <div class="actions">
+    <button class="cta" data-go="map"><svg><use href="#rocket"/></svg><span data-t="explore">Explorar universo</span></button>
+    <button class="cta outline" data-go="projects"><svg><use href="#folder"/></svg><span data-t="see">Ver projetos</span></button>
+   </div>
+  </div>
+ </section>
+</main>
+<footer>
+ <div class="location"><svg><use href="#loc"/></svg><span data-t="place">Cabedelo, PB · Brasil</span><i></i><time id="time"></time></div>
+ <a href="#agentes" id="readJump" class="readjump"><svg aria-hidden="true" viewBox="0 0 20 26"><rect x="3" y="1.5" width="14" height="23" rx="7"/><path d="M10 7v4"/></svg><span data-t="read">Ler portfólio</span></a>
+ <div class="foottools">
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-winicius-de-oliveira-souza-7a3997222/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer"><svg><use href="#linkedin"/></svg></a>
+  <a href="https://github.com/winicius2003" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener noreferrer"><svg><use href="#github"/></svg></a>
+  <span class="sep"></span>
+  <button class="motionToggle" id="motion" data-label="pause"><svg><use href="#pause"/></svg></button>
+  <button id="expand" data-label="full"><svg><use href="#fullscreen"/></svg></button>
+ </div>
 </footer>
-   
-    <!-- Scripts Bootstrap e JavaScript personalizado -->
-    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-    <script src="assents/seu-script.js"></script>    
+</div>
+ <section id="map" aria-labelledby="mapTitle">
+  <div class="maphead">
+   <div><h2 id="mapTitle" tabindex="-1" data-t="map">Mapa orbital</h2><p id="hint"></p></div>
+   <div class="mapstatus"><div class="counter"><span data-t="visited">Destinos visitados</span><strong id="score">0 / 4</strong><div id="meter"><i></i><i></i><i></i><i></i></div></div>
+   <button class="circle motionToggle" data-label="pause"><svg><use href="#pause"/></svg></button></div>
+  </div>
+  <div id="space">
+   <canvas id="paths" aria-hidden="true"></canvas>
+   <div id="planets"></div>
+   <div id="ship"><img src="data:image/webp;base64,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" alt=""><div></div></div>
+  </div>
+  <div class="mapfoot">
+   <a class="map-next" href="#agentes"><svg aria-hidden="true"><use href="#orbit"/></svg><span data-t="read">Ler portfólio</span></a>
+   <button class="textbutton" data-go="home"><svg><use href="#home"/></svg><span data-t="home">Início</span></button>
+   <span class="controltip"><span class="keys">W A S D</span><span data-t="steer">Pilotar</span><span class="keys">SHIFT</span><span data-t="boost">Acelerar</span></span>
+   <button class="textbutton" id="reset"><svg><use href="#replay"/></svg><span data-t="restart">Reiniciar voo</span></button>
+  </div>
+ </section>
+<div id="reading">
+ <div class="readingbar">
+  <div class="barin">
+   <a href="#app" class="backtop" data-label="top"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4MiA0MyIgZmlsbD0iI2ZmZmFmNyI+PHBhdGggZD0iTTExIDVoMjFsLTYgMjVjLTEuNDUgNi00LjEgOC4yLTEwLjIgOC4ySDBsMi4xLThoMTIuNGMyLjMgMCAzLjUtLjYgNC4yLTMuNUwyMiAxM0g5WiIvPjxwYXRoIGQ9Ik0zNSA1aDhsMS41IDIwTDU2IDVoNi41bDEuMiAyMC4yTDc0IDVoOEw2NCAzOC4yaC03LjJMNTUgMTkuNiA0NCAzOC4yaC03LjJaIi8+PHBhdGggZmlsbD0iI0ZGQkQ4OCIgZD0iTTExIDVoMTZsLTEuNyA4SDlaIi8+PC9zdmc+Cg==" width="49" height="29" alt="JW"></a>
+   <div class="jumpnav" role="navigation" data-label="navigation">
+    <a data-t="agents" href="#agentes">Agentes de IA</a><a data-t="skills" href="#habilidades">Habilidades</a><a data-t="career" href="#trajetoria">Trajetória</a><a data-t="projects" href="#projetos">Projetos</a><a data-t="research" href="#mms">Pesquisa</a><a data-t="contact" href="#contato">Contato</a>
+   </div>
+   <button class="motionToggle readmotion" data-label="pause"><svg><use href="#pause"/></svg></button>
+   <div class="lang" role="group" aria-label="Idioma / Language"><button lang="pt" data-l="pt" aria-label="Português">PT</button><span>/</span><button lang="en" data-l="en" aria-label="English">EN</button></div>
+  </div>
+  <div id="readProgress" aria-hidden="true"></div>
+ </div>
+ <div id="narrative">
+  <section id="agentes" class="readsection agents">
+   <div class="agentcopy">
+    <div class="eyebrow">Inteligência artificial</div>
+    <h2>Como uso agentes de IA</h2>
+    <h3>Revisões em paralelo</h3>
+    <p>Usei o Codex para dividir a revisão deste portfólio entre dois agentes. Pedi a um que verificasse se todos os controles cabiam na tela. Ele encontrou botões cortados no celular em modo paisagem. O outro testou o voo e descobriu que arrastar a nave depois do pouso podia reabrir um painel. Usei os dois casos para testar as correções no navegador.</p>
+    <h3>Arapukú, meu assistente local</h3>
+    <p>No meu protótipo em Python, separo duas decisões. Primeiro, identifico a intenção do pedido e escolho um perfil com instruções próprias. Depois, defino quais ferramentas ele pode usar. Uma dúvida de estudo pede uma busca na base local. Já a leitura de um aviso na tela exige permissão para fazer uma captura.</p>
+    <div class="tags"><span class="tag">Codex</span><span class="tag">Python</span><span class="tag">Ollama</span><span class="tag">OCR</span><span class="tag">RAG</span></div>
+   </div>
+   <article class="trace">
+    <div class="tracebar"><span><svg aria-hidden="true"><use href="#orbit"/></svg> Arapukú</span><small>Simulação local</small></div>
+    <div class="scenarios" role="group" aria-label="Escolha um exemplo"><button type="button" data-scenario="0" aria-pressed="true">Código</button><button type="button" data-scenario="1" aria-pressed="false">Estudo</button><button type="button" data-scenario="2" aria-pressed="false">Tela</button><button type="button" data-scenario="3" aria-pressed="false">E-mail</button></div>
+    <div id="exampleFlow" aria-live="polite"><p class="question">“Revise esta pasta do projeto.”</p><ol class="flowlist"><li><h4>Identificar a tarefa</h4><p>A intenção de revisão direciona o pedido ao perfil de programação.</p></li><li><h4>Limitar a leitura</h4><p>Só a pasta escolhida entra na análise. Dependências, arquivos ocultos e links simbólicos ficam de fora.</p></li><li><h4>Analisar o código</h4><p>Regras locais verificam até 300 arquivos, com limite total de 5 MB, sem executar o código.</p></li><li><h4>Entregar para revisão</h4><p>O relatório indica arquivos e trechos que merecem revisão humana.</p></li></ol></div>
+    <small class="demoNote">Esta simulação não acessa seus arquivos, tela ou e-mail.</small>
+   </article>
+  </section>
+  <section id="habilidades" class="readsection tech">
+   <div class="eyebrow">Habilidades</div><h2>Engenharia na prática</h2><div class="fields"><article class="field reveal"><span class="fieldname">Backend</span><h3>Regras de negócio em APIs REST</h3><p>No PagBank, desenvolvo serviços em Java e Spring Boot para limites financeiros. Quando uma pessoa pede uma mudança de limite, a API precisa validar os dados, consultar o estado atual e registrar a decisão. Para investigar um resultado inesperado, comparo a resposta do serviço com o histórico da solicitação no PostgreSQL.</p><div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">REST</span><span class="tag">PostgreSQL</span></div></article><article class="field reveal"><span class="fieldname">Mensageria</span><h3>Processamento assíncrono</h3><p>Trabalho com filas do Amazon SQS e tarefas agendadas. Para avaliar o uso de filas antigas em homologação, cruzo métricas de envio e consumo no CloudWatch com as integrações de eventos e a configuração do Terraform. Assim consigo distinguir uma fila ociosa de uma que só recebe mensagens em situações específicas.</p><div class="tags"><span class="tag">Amazon SQS</span><span class="tag">CloudWatch</span><span class="tag">Terraform</span></div></article><article class="field reveal"><span class="fieldname">Dados</span><h3>Transações Pix e consultas SQL</h3><p>Na equipe de dados, trabalhei com tabelas e visões analíticas da conta digital. Escrevi consultas SQL para acompanhar pagamentos Pix e Pix parcelado. Hoje uso essa experiência para relacionar registros de transações, contadores de uso e mudanças de limite ao investigar o comportamento de uma API.</p><div class="tags"><span class="tag">SQL</span><span class="tag">Snowflake</span><span class="tag">PostgreSQL</span></div></article><article class="field reveal"><span class="fieldname">Observabilidade</span><h3>Como investigo uma API lenta</h3><p>Em um incidente com muitas transações, o volume de logs pressionou a memória do serviço. Para investigar esse tipo de problema, comparo a latência, o uso de memória e o fluxo de requisições no mesmo intervalo. Depois, uso os logs para localizar a etapa em que o tempo de resposta aumentou.</p><div class="tags"><span class="tag">Prometheus</span><span class="tag">CloudWatch</span><span class="tag">Logs</span></div></article><article class="field reveal"><span class="fieldname">Entrega</span><h3>Da mudança de código à validação</h3><p>Uso Git para revisar o que mudou, Maven para compilar e testar serviços Java e Jenkins para acompanhar a integração contínua. Recorro ao GitHub Copilot e ao Kiro para explorar trechos de código e alternativas de implementação. Confiro as sugestões com as regras do serviço e os testes disponíveis.</p><div class="tags"><span class="tag">Git</span><span class="tag">Maven</span><span class="tag">Jenkins</span><span class="tag">GitHub Copilot</span><span class="tag">Kiro</span></div></article><article class="field reveal"><span class="fieldname">IA local</span><h3>O que medir em um modelo local</h3><p>Na pesquisa MMS, comparo o espaço ocupado pelos pesos, o pico de RAM e a velocidade de geração em CPU. Para avaliar o efeito na saída, comparo as previsões do protótipo com as do modelo de referência. Também leio as respostas para identificar perdas de coerência que uma métrica isolada pode esconder.</p><div class="tags"><span class="tag">Python</span><span class="tag">LLMs</span><span class="tag">CPU</span></div></article></div>
+  </section>
+  <section id="trajetoria" class="readsection timeline">
+   <div class="sticktitle"><div class="eyebrow">Trajetória</div><h2>Das vendas à engenharia de software</h2>
+    <div class="trailart" aria-hidden="true"><svg viewBox="0 0 360 162"><defs><linearGradient id="routegradient"><stop stop-color="#ffc693"/><stop offset="1" stop-color="#c09cff"/></linearGradient></defs>
+     <g stroke="url(#routegradient)"><ellipse cx="177" cy="79" rx="133" ry="42" transform="rotate(-16 177 79)" opacity=".5"/>
+      <ellipse cx="177" cy="79" rx="175" ry="58" transform="rotate(-16 177 79)" opacity=".25" stroke-dasharray="2 6"/>
+      <circle cx="177" cy="79" r="31" fill="#201529" stroke-width="1.3"/>
+      <path d="M147 86q28 12 59-15M156 100q28 4 49-14M158 65q17 2 32-10" opacity=".6"/>
+      <circle cx="257" cy="24" r="5" fill="#ffcd9c"/><circle cx="83" cy="134" r="3" fill="#c4a8f2"/>
+     </g></svg></div>
+   </div><div class="steps"><article class="milestone reveal"><span class="when">2022</span><h3>Antes do código</h3><p>Em 2022, eu trabalhava na secretaria de uma escola de inglês. Quando entrei no PagBank, comecei vendendo máquinas de cartão. Foi nas vendas que encontrei o primeiro problema que quis resolver programando.</p></article><article class="milestone reveal"><span class="when">Vendas</span><h3>Uma conta feita à mão</h3><p>Para saber se eu ia bater a meta do mês, fazia as contas à mão. Quando transformei esse cálculo na MetaCalculadora, meus colegas de vendas foram os primeiros a usar um programa que eu tinha escrito.</p></article><article class="milestone reveal"><span class="when">2025</span><h3>Da graduação ao estágio</h3><p>Em janeiro, concluí a graduação em Análise e Desenvolvimento de Sistemas. No estágio no PagBank, comecei trabalhando com dados de transações Pix. Depois, passei a desenvolver e investigar APIs de limites financeiros.</p></article><article class="milestone reveal"><span class="when">Desde dez. 2025</span><h3>Engenharia de software no PagBank</h3><p>Hoje, como engenheiro de software trainee, desenvolvo serviços em Java e Spring Boot. Quando um serviço demora a responder, uso logs e métricas para entender como o volume de transações afeta o sistema.</p></article></div>
+  </section>
+  <section id="projetos" class="readsection works">
+   <div class="section-heading"><div class="eyebrow">Projetos</div><h2>Projetos que construí</h2></div>
+   <article class="projectrow reveal"><div class="projectinfo"><svg class="project-symbol" viewBox="0 0 64 64" aria-hidden="true"><path d="M9 51h45M14 44V31h7v13m7 0V23h7v21m7 0V13h7v31M11 23l12-9 9 2 9-9"/><circle cx="41" cy="7" r="2.6"/></svg><h3>MetaCalculadora</h3></div><div><h4>Vou bater a meta este mês?</h4><p>Na venda de máquinas de cartão do PagBank, eu precisava acompanhar o volume de pagamentos e a margem. Criei a MetaCalculadora para automatizar a conta que fazíamos à mão. Assim, qualquer colega podia inserir seus números e ver a projeção do mês. Foi o projeto que me ajudou a me destacar em vendas e a iniciar minha mudança de carreira.</p><div class="projectmeta"><div class="tags"><span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">Thymeleaf</span><span class="tag">Docker</span></div><a class="repourl" href="https://github.com/winicius2003/MetaCalculadora" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg>Ver código</a></div></div></article><article class="projectrow reveal"><div class="projectinfo"><svg class="project-symbol" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 18Q21 9 7 13v33q13-4 25 4 12-8 25-4V13q-14-4-25 5v32m-17-27 10 2m-10 6 10 2m14-8 10-2m-10 10 10-2"/></svg><h3>LiterAlura</h3></div><div><h4>Um projeto a quatro mãos</h4><p>Ajudei um colega que estava fazendo um curso de APIs na Alura. Juntos, criamos um catálogo de livros em Java. A aplicação consulta a API Gutendex e guarda livros e autores para que o leitor possa pesquisar pelo terminal.</p><div class="projectmeta"><div class="tags"><span class="tag">Java 17</span><span class="tag">Spring Boot</span><span class="tag">H2</span><span class="tag">Gutendex</span></div><a class="repourl" href="https://github.com/winicius2003/LiberAlura" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg>Ver código</a></div></div></article><article class="projectrow reveal"><div class="projectinfo"><svg class="project-symbol" viewBox="0 0 64 64" aria-hidden="true"><path d="M6 32h13l6-14 11 28 6-14h16M11 23v18m7-25v10m0 12v10m28-32v10m0 12v10m7-25v18"/></svg><h3>Fit Core</h3></div><div><h4>A rotina de uma academia</h4><p>Com o Fit Core, tentei criar um sistema de gestão para academias. Queria entender como reunir a gestão dos alunos e a rotina administrativa em um único sistema.</p><div class="projectmeta"><div class="tags"><span class="tag">ERP</span></div></div></div></article><article class="projectrow reveal"><div class="projectinfo"><svg class="project-symbol" viewBox="0 0 64 64" aria-hidden="true"><circle cx="28" cy="27" r="18"/><path d="m41 40 14 14M16 31l9-10 7 8 8-8"/><circle cx="25" cy="21" r="3"/><circle cx="32" cy="29" r="3"/></svg><h3>FinderPags</h3></div><div><h4>De dados públicos a clientes em potencial</h4><p>Criei o FinderPags para ajudar na prospecção comercial. Usei a base pública de CNPJs da Receita Federal para encontrar empresas que poderiam se tornar clientes e organizar a captação de leads.</p><div class="projectmeta"><div class="tags"><span class="tag">CNPJ</span></div></div></div></article><article class="projectrow reveal"><div class="projectinfo"><svg class="project-symbol" viewBox="0 0 64 64" aria-hidden="true"><rect x="13" y="6" width="38" height="52" rx="6"/><path d="M21 18h22m-22 7h22m-22 7h14m-14 7h10m-3 12h8"/></svg><h3>READZIO</h3></div><div><h4>Leitura sem conexão</h4><p>Criei um leitor de PDF e EPUB para Android. A biblioteca e o progresso de leitura ficam no aparelho. Assim, dá para fechar o aplicativo, ficar sem conexão e voltar à página onde você parou.</p><div class="projectmeta"><div class="tags"><span class="tag">React Native</span><span class="tag">TypeScript</span><span class="tag">Android</span></div><a class="repourl" href="https://github.com/winicius2003/readzio" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg>Ver código</a></div></div></article>
+  </section>
+  <section id="mms" class="readsection research reveal">
+   <div class="labhead"><div class="eyebrow">Pesquisa independente</div><h2>IA local em computadores simples</h2></div>
+   <div class="labintro"><h3>MMS · Memória de Materialização Seletiva</h3><p>Quero que pessoas com computadores modestos também possam usar grandes modelos de linguagem (LLMs) localmente. Com esse objetivo, iniciei a MMS, uma pesquisa independente que estou desenvolvendo para ingressar no mestrado. Comecei com um modelo pequeno para medir o que acontece com o espaço em disco, a memória e a velocidade.</p></div>
+   <figure class="comparison">
+    <figcaption>Espaço ocupado pelos pesos</figcaption>
+    <div class="bars"><div><span>Modelo de referência</span><b>269,03 MB</b></div><div class="bar"><i></i></div>
+     <div><span>MMS69</span><b>129,14 MB</b></div><div class="bar"><i style="width:48%"></i></div></div>
+   </figure>
+   <div class="labresults"><div class="numbers"><div><strong>≈52%</strong><span>menos espaço para os pesos</span></div><div><strong>≈139 MiB</strong><span>pico de RAM</span></div><div><strong>7–8,5</strong><span>tokens por segundo</span></div></div><p class="research-note">Medições em testes curtos do protótipo MMS69 em um Intel Core i5, sem GPU dedicada. Os pesos do modelo passaram de 269,03 MB para 129,14 MB. Ainda estou investigando até onde a redução preserva a qualidade das respostas em modelos maiores.</p></div>
+  </section>
+  <section id="contato" class="readsection finale reveal">
+   <div class="eyebrow">Contato</div>
+   <h2>Meu sonho é criar novas tecnologias que mudem a vida das pessoas para melhor.</h2>
+   <p>Moro em Cabedelo, na Paraíba. Se você trabalha com backend, sistemas distribuídos ou IA local, gostaria de conhecer o seu projeto.</p>
+   <div class="links">
+    <a class="contactemail" href="mailto:jwinicius.souza@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>jwinicius.souza@gmail.com</a>
+    <a class="textbutton" href="https://www.linkedin.com/in/jo%C3%A3o-winicius-de-oliveira-souza-7a3997222/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+    <a class="textbutton" href="https://github.com/winicius2003" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+   </div>
+   <div class="endnote"><span>João Winicius de Oliveira Souza</span><a href="#app">Voltar ao início</a></div>
+  </section></div>
+</div>
+<dialog id="station" aria-labelledby="panelTitle">
+ <div class="paneltop">
+  <span class="mono" id="stationName"></span>
+  <div class="lang" role="group" aria-label="Idioma / Language"><button lang="pt" data-l="pt" aria-label="Português">PT</button><span>/</span><button lang="en" data-l="en" aria-label="English">EN</button></div>
+  <button class="circle" id="closePanel" data-label="close" autofocus><svg><use href="#close"/></svg></button>
+ </div>
+ <div class="panelbody">
+  <h2 id="panelTitle"></h2>
+  <div id="panel"></div>
+ </div>
+ <div class="panelbottom"><button class="textbutton" data-go="map"><svg><use href="#orbit"/></svg><span data-t="map">Mapa orbital</span></button><button id="next" class="textbutton"></button></div>
+</dialog>
+<div id="toast" role="status"></div>
+<script src="js/particles.js"></script>
+<script src="js/main.js"></script>
+<!--
+Imagens do portfólio de João Winicius
+
+Criação e restauração com o gerador de imagens integrado. O retrato usa como referência a foto enviada pelo autor. Os quatro planetas e a nave vêm do seu portfólio Órbita anterior. O código em Canvas cria a animação.
+
+No site, os arquivos ficam em dist/assets/joao.webp e dist/assets/horizonte.webp. Nesta edição portátil, as imagens estão incorporadas no HTML.
+
+Retrato
+Use case: identity-preserve. Edit target: the supplied square photograph of João, a real man in a white shirt against yellow with arms folded. Make an extremely faithful high quality photographic restoration of THIS EXACT PHOTO for a personal website. The highest priority is to keep his actual original face, identity, distinct natural asymmetry, neck length, jaw width, ears, exact hairline and short black hair, nose, lips, brows and the same slightly low camera viewpoint, expression and gaze. Keep his real physique, shoulder and arm widths, proportions and crossed arms exactly as supplied. Do NOT beautify, slim, age, stylize, add a beard or change his face or pose. Remove all of the yellow background cleanly to actual transparency including around the ears. Restore detail and balance lighting on the original face, gently lift deep shadows. Make the plain crewneck shirt matte dark charcoal navy in place of white with realistic folds and no logo. A subtle cool ice blue rim along the outer shoulders and right hair edge, natural skin, pores, subtle real texture, no plastic smoothing or special effects. Keep the whole hair and elbows inside, centered, same square chest-up composition as source with minimal space at top, bottom cropped through crossed arms. Only the man on transparent. No props or text.
+
+Horizonte
+Original very wide panoramic cinematic photograph for a premium interactive personal website. IMAX ultra-real deep space view looking over the very curved limb of a massive Earth-like planet in eclipse. Dramatic but restrained dark midnight navy / ink blue and glacial cyan. Composition is essential: top 73 percent is expansive open near BLACK deep space, scattered very fine tiny sharp stars and a whisper of deep-blue Milky Way dust, a bit richer to the far right. Leave the entire upper and middle left side clear and very dark. At the very bottom, a sweeping majestic arc, Earth's midnight surface only filling the lower 18 percent of the frame, higher on the RIGHT, falls away out of the frame bottom left. A thread-thin arc of luminous atmospheric blue airglow around the horizon, with a bright intensely cyan-blue dawn glint breaking right at the far right third, grazing wisps of beautiful fine edge-lit atmospheric clouds. Silvery details on the dark side, scattered tiny warm golden city clusters. Single tiny distant crescent moon with dark face in high right corner. Very understated costly real astrophotography, delicate airy haze, beautiful and mysterious, rich near-black shadows. One single continuous realistic scene. No human, no spacecraft, no text, no watermark, no graphic elements, no buildings, no extra planets, no colorful nebula, no purple, no sci-fi UI. Landscape 16:9 wide.
+
+
+Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+-->
 </body>
 </html>
