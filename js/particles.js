@@ -61,11 +61,6 @@ const art = (() => {
   body=face.getContext('2d');flight=particles.getContext('2d');sctx=ambient.getContext('2d');
   original.width=original.height=side;const cx=original.getContext('2d',{willReadFrequently:true});
   cx.drawImage(photo,0,0,side,side);
-  // Soften the outer border of the photographic background into the star field.
-  cx.save();cx.globalCompositeOperation='destination-in';
-  const vignette=cx.createRadialGradient(side*.5,side*.46,side*.34,side*.5,side*.46,side*.61);
-  vignette.addColorStop(0,'#fff');vignette.addColorStop(.45,'#fff');vignette.addColorStop(1,'#ffffff00');
-  cx.fillStyle=vignette;cx.fillRect(0,0,side,side);cx.restore();
   const image=cx.getImageData(0,0,side,side), pixels=image.data;
   const oc=result.getContext('2d'),mask=new Uint8ClampedArray(side*side);
   const edged=(k,step)=>pixels[k+step]<90||pixels[k-step]<90||pixels[k+step*side]<90||pixels[k-step*side]<90;
@@ -79,8 +74,8 @@ const art = (() => {
    let fade=1-ramp(v,.86,.996);
    mask[k/4]=(1-dissolve)*fade*255;
    let r=pixels[k],g=pixels[k+1],b=pixels[k+2],lum=.3*r+.6*g+.1*b;
-   const tint=.30+flank*.28+(outer?.11:0)+mix*.19;
-   const rim=(edge?.46:outer?.15:0)+dissolve*.6;
+   const tint=.12+flank*.17+(outer?.07:0)+mix*.15;
+   const rim=(edge?.24:outer?.10:0)+dissolve*.5;
    pixels[k]=(r*(1-tint)+lum*tint*1.0)*.98+rim*57;
    pixels[k+1]=(g*(1-tint)+lum*tint*.97)+rim*23;
    pixels[k+2]=(b*(1-tint)+lum*tint*1.10)+rim*56+5;
@@ -248,7 +243,7 @@ const art = (() => {
   if(!reduced.matches&&!stopped)replay();else start()
  };
  photo.onerror=()=>{holder.classList.add('failed');el('repeat').hidden=true};
- photo.src='assets/profile-2026.webp';
+ photo.src='assets/profile-transparent.webp';
  let resizeTimer;
  addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{starfield();prep();start()},110)});
  function refreshMotion(){
