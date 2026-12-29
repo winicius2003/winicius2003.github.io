@@ -2,9 +2,7 @@
 // Canvas layers share a square coordinate system with a margin for the orbits.
 const art = (() => {
  const el=id=>document.getElementById(id), PI=Math.PI,TAU=2*PI;
- const photo=new Image(), holder=el('portrait'), face=el('face'), orbit=el('geometry'), particles=el('sparks'), stars=el('stars');
- photo.id='portraitPhoto';photo.alt='';photo.setAttribute('aria-hidden','true');photo.decoding='async';photo.fetchPriority='high';
- holder.insertBefore(photo,particles);
+ const photo=el('portraitPhoto'), holder=el('portrait'), face=el('face'), orbit=el('geometry'), particles=el('sparks'), stars=el('stars');
  const buffer=()=>document.createElement('canvas'), random=Math.random;
  const clamp=v=>Math.max(0,Math.min(1,v)), ramp=(v,a,b)=>{let t=clamp((v-a)/(b-a));return t*t*(3-2*t)};
  const sprite=buffer(), result=buffer(), ambient=buffer(), original=buffer();
@@ -169,7 +167,7 @@ const art = (() => {
  }
  function render(p){
   // Native image layer: retain the source detail instead of resampling and recoloring facial pixels.
-  photo.style.opacity=String(ramp(p,.36,.90));
+  photo.style.opacity='1';
   body.clearRect(0,0,dim,dim);body.globalAlpha=ramp(p,.37,1);body.drawImage(ambient,0,0);
   body.globalAlpha=1;
  }
@@ -247,16 +245,14 @@ const art = (() => {
  holder.addEventListener('pointermove',e=>{let r=particles.getBoundingClientRect();mouse.x=(e.clientX-r.left)*dim/r.width;mouse.y=(e.clientY-r.top)*dim/r.height});
  holder.addEventListener('pointerleave',()=>mouse.x=mouse.y=-2000);
  starfield();
- photo.onload=()=>{
+ function photoLoaded(){
   holder.classList.add('photo-ready');prepared=false;
   prep();
   if(!reduced.matches&&!stopped)replay();else start()
- };
- photo.onerror=()=>{
-  if(!photo.dataset.fallback){photo.dataset.fallback='1';photo.src='assets/profile-transparent.webp';return}
-  holder.classList.add('failed');el('repeat').hidden=true;
- };
- photo.src='assets/profile-hd.webp';
+ }
+ photo.addEventListener('load',photoLoaded);
+ photo.addEventListener('error',()=>{holder.classList.add('failed');el('repeat').hidden=true});
+ if(photo.complete&&photo.naturalWidth)photoLoaded();
  let resizeTimer;
  addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{starfield();prep();start()},110)});
  function refreshMotion(){

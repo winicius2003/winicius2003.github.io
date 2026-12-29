@@ -214,7 +214,7 @@ dialog::backdrop{background:#0a051221;backdrop-filter:blur(3px)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .still *{transition:none!important;animation:none!important}
 main{min-width:0}
-html:not(.enhanced) #portrait,#portrait.failed{background:url(../assets/profile-transparent.webp) center 46%/86% auto no-repeat;mask-image:linear-gradient(#000 73%,transparent 95%)}
+html:not(.enhanced) #portrait,#portrait.failed{background:none}
 @media(max-width:760px),(max-aspect-ratio:4/5){
  #portrait{width:min(100%,44svh,500px);min-width:min(69vw,360px)}
  .foottools{gap:6px}.foottools .sep{margin-inline:3px}
@@ -619,5 +619,6 @@ html:not(.enhanced) #portrait:after{
 @keyframes readOrbit{to{rotate:1turn}}
 
 /* Native high-resolution portrait: effects remain on independent canvas layers. */
-#portraitPhoto{position:absolute;left:7%;top:6.5%;width:86%;height:86%;object-fit:contain;pointer-events:none;user-select:none;opacity:0;visibility:hidden;mask-image:linear-gradient(to bottom,#000 76%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 76%,transparent 100%)}
-#portrait.photo-ready #portraitPhoto{visibility:visible}
+#portraitPhoto{position:absolute;left:7%;top:6.5%;width:86%;height:86%;object-fit:contain;pointer-events:none;user-select:none;opacity:1;visibility:visible;image-rendering:auto;filter:none;z-index:3;mask-image:linear-gradient(to bottom,#000 84%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 84%,transparent 100%)}
+#portrait .halo{z-index:0}#portrait #geometry{z-index:1}#portrait #face,#portrait #sparks{z-index:2}#portrait #repeat{z-index:4}
+#portrait.failed #portraitPhoto{visibility:hidden}
