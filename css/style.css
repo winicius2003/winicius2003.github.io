@@ -214,7 +214,7 @@ dialog::backdrop{background:#0a051221;backdrop-filter:blur(3px)}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .still *{transition:none!important;animation:none!important}
 main{min-width:0}
-html:not(.enhanced) #portrait,#portrait.failed{background:url(../assets/profile-transparent.webp) center/contain no-repeat;mask-image:linear-gradient(#000 68%,transparent 100%)}
+html:not(.enhanced) #portrait,#portrait.failed{background:url(../assets/profile-transparent.webp) center 46%/86% auto no-repeat;mask-image:linear-gradient(#000 73%,transparent 95%)}
 @media(max-width:760px),(max-aspect-ratio:4/5){
  #portrait{width:min(100%,44svh,500px);min-width:min(69vw,360px)}
  .foottools{gap:6px}.foottools .sep{margin-inline:3px}

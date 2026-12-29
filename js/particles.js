@@ -60,26 +60,30 @@ const art = (() => {
   for(const c of [face,orbit,particles,ambient,result]){c.width=dim;c.height=dim}
   body=face.getContext('2d');flight=particles.getContext('2d');sctx=ambient.getContext('2d');
   original.width=original.height=side;const cx=original.getContext('2d',{willReadFrequently:true});
-  cx.drawImage(photo,0,0,side,side);
+  cx.imageSmoothingEnabled=true;cx.imageSmoothingQuality='high';
+  const portraitSize=side*.86;
+  cx.drawImage(photo,(side-portraitSize)/2,side*.065,portraitSize,portraitSize);
   const image=cx.getImageData(0,0,side,side), pixels=image.data;
   const oc=result.getContext('2d'),mask=new Uint8ClampedArray(side*side);
-  const edged=(k,step)=>pixels[k+step]<90||pixels[k-step]<90||pixels[k+step*side]<90||pixels[k-step*side]<90;
+  const sourceAlpha=new Uint8ClampedArray(side*side);
+  for(let p=0;p<sourceAlpha.length;p++)sourceAlpha[p]=pixels[p*4+3];
+  const edged=(k,step)=>{const p=(k-3)/4,d=Math.max(1,Math.round(step/4)),x=p%side,y=Math.floor(p/side);return x<d||x+d>=side||y<d||y+d>=side||sourceAlpha[p+d]<90||sourceAlpha[p-d]<90||sourceAlpha[p+d*side]<90||sourceAlpha[p-d*side]<90};
   const check=4*Math.max(1,Math.round(side*.015));
   for(let y=0;y<side;y++)for(let x=0;x<side;x++){
    let k=(y*side+x)*4,alpha=pixels[k+3];if(alpha<8)continue;
    const v=y/side,u=x/side,edge=edged(k+3,check),outer=edged(k+3,check*3);
    const wave=.046*Math.sin(u*14+v*8)+.024*Math.sin(u*35-v*26)+.009*Math.cos(u*77+v*89);
-   let mix=ramp(v+wave,.57,.96),flank=ramp(Math.abs(u-.482),.11,.39);
-   let dissolve=clamp(mix+flank*.44*ramp(v,.39,.7)+(edge?.15:0)*ramp(v,.06,.45));
-   let fade=1-ramp(v,.86,.996);
+   let mix=ramp(v+wave,.72,.93),flank=ramp(Math.abs(u-.482),.19,.43);
+   let dissolve=clamp(mix+flank*.32*ramp(v,.63,.85)+(edge?.08:0)*ramp(v,.64,.88));
+   let fade=1-ramp(v,.83,.935);
    mask[k/4]=(1-dissolve)*fade*255;
    let r=pixels[k],g=pixels[k+1],b=pixels[k+2],lum=.3*r+.6*g+.1*b;
-   const tint=.12+flank*.17+(outer?.07:0)+mix*.15;
-   const rim=(edge?.24:outer?.10:0)+dissolve*.5;
+   const tint=.025+flank*.06*ramp(v,.6,.85)+mix*.10;
+   const rim=(edge?.08:outer?.025:0)*ramp(v,.5,.85)+dissolve*.32;
    pixels[k]=(r*(1-tint)+lum*tint*1.0)*.98+rim*57;
    pixels[k+1]=(g*(1-tint)+lum*tint*.97)+rim*23;
    pixels[k+2]=(b*(1-tint)+lum*tint*1.10)+rim*56+5;
-   pixels[k+3]=alpha*fade*(1-dissolve*.85)*(random()<dissolve**2?.12:1);
+   pixels[k+3]=alpha*fade*(1-dissolve*.76)*(v>.72&&random()<dissolve**2?.18:1);
   }
   oc.putImageData(image,padding,padding);
   // Build a motion target per sampled point. The portrait holds its photographic detail between particles.
@@ -94,12 +98,13 @@ const art = (() => {
    groups[group].push({x:x1,y:y1,sx:s*Math.cos(a),sy:s*Math.sin(a),turn:(random()-.4)*2.7,delay:random()*.34+v*.16,r:(.8+random()*1.8)*unit});
   }
   sctx.globalCompositeOperation='lighter';
-  for(let i=0;i<side*68;i++){
+  for(let i=0;i<side*36;i++){
    let x=Math.floor(random()*side),y=Math.floor(random()*side),k=(y*side+x)*4;
    if(pixels[k+3]<5&&mask[k/4]===0)continue;
    let f=1-mask[k/4]/255,edge=edged(k+3,Math.round(check*.375)*4);
    if(f<.01&&!edge&&random()<.986)continue;
-   let v=y/side,sideway=(x>side*.51?1:-1), w=(edge?.67:0)+f;
+   let v=y/side,sideway=(x>side*.51?1:-1), w=(edge?.42:0)+f;
+   if(v<.67&&Math.abs(x/side-.5)<.26)continue;
    const kick=random()**3*w*side*.20;
    let px=padding+x+kick*sideway,py=padding+y+(random()-.43)*kick-.35*kick*sideway;
    let b=random(),size=(.75+b**5*2.4)*unit;
