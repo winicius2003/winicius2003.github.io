@@ -3,6 +3,8 @@
 const art = (() => {
  const el=id=>document.getElementById(id), PI=Math.PI,TAU=2*PI;
  const photo=new Image(), holder=el('portrait'), face=el('face'), orbit=el('geometry'), particles=el('sparks'), stars=el('stars');
+ photo.id='portraitPhoto';photo.alt='';photo.setAttribute('aria-hidden','true');photo.decoding='async';photo.fetchPriority='high';
+ holder.insertBefore(photo,particles);
  const buffer=()=>document.createElement('canvas'), random=Math.random;
  const clamp=v=>Math.max(0,Math.min(1,v)), ramp=(v,a,b)=>{let t=clamp((v-a)/(b-a));return t*t*(3-2*t)};
  const sprite=buffer(), result=buffer(), ambient=buffer(), original=buffer();
@@ -166,8 +168,9 @@ const art = (() => {
   ctx.restore()
  }
  function render(p){
-  body.clearRect(0,0,dim,dim);body.globalAlpha=ramp(p,.42,.94);
-  body.drawImage(result,0,0);body.globalAlpha=ramp(p,.37,1);body.drawImage(ambient,0,0);
+  // Native image layer: retain the source detail instead of resampling and recoloring facial pixels.
+  photo.style.opacity=String(ramp(p,.36,.90));
+  body.clearRect(0,0,dim,dim);body.globalAlpha=ramp(p,.37,1);body.drawImage(ambient,0,0);
   body.globalAlpha=1;
  }
  function draw(t){
@@ -198,7 +201,7 @@ const art = (() => {
    if(q>0){
     reconverging=true;
     body.clearRect(0,0,dim,dim);
-    body.globalAlpha=1-q*.10;body.drawImage(result,0,0);
+    photo.style.opacity='1';
     body.globalAlpha=1-q*.85;body.drawImage(ambient,0,0);body.globalAlpha=1;
     for(let j=0;j<groups.length;j++){
      flight.fillStyle=tones[j%6];
@@ -206,7 +209,8 @@ const art = (() => {
      const pool=groups[j];
      for(let i=0;i<pool.length;i+=3){
       const a=pool[i],sx=(a.x-dim/2)/side,sy=(a.y-padding)/side;
-      const fade=Math.max(ramp(Math.abs(sx),.125,.25),ramp(sy,.42,.69));
+      if(sy<.68&&Math.abs(sx)<.28)continue;
+      const fade=Math.max(ramp(Math.abs(sx),.23,.37),ramp(sy,.62,.84));
       if(fade<.08)continue;
       const travel=q*fade*(.09+a.delay*.38);
       const xx=a.x+travel*(a.sx+side*sx*.95), yy=a.y+travel*(a.sy*.58-side*sx*.56);
@@ -244,11 +248,15 @@ const art = (() => {
  holder.addEventListener('pointerleave',()=>mouse.x=mouse.y=-2000);
  starfield();
  photo.onload=()=>{
+  holder.classList.add('photo-ready');prepared=false;
   prep();
   if(!reduced.matches&&!stopped)replay();else start()
  };
- photo.onerror=()=>{holder.classList.add('failed');el('repeat').hidden=true};
- photo.src='assets/profile-transparent.webp';
+ photo.onerror=()=>{
+  if(!photo.dataset.fallback){photo.dataset.fallback='1';photo.src='assets/profile-transparent.webp';return}
+  holder.classList.add('failed');el('repeat').hidden=true;
+ };
+ photo.src='assets/profile-hd.webp';
  let resizeTimer;
  addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(()=>{starfield();prep();start()},110)});
  function refreshMotion(){

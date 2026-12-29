@@ -617,3 +617,7 @@ html:not(.enhanced) #portrait:after{
  animation:readOrbit 15s linear infinite
 }
 @keyframes readOrbit{to{rotate:1turn}}
+
+/* Native high-resolution portrait: effects remain on independent canvas layers. */
+#portraitPhoto{position:absolute;left:7%;top:6.5%;width:86%;height:86%;object-fit:contain;pointer-events:none;user-select:none;opacity:0;visibility:hidden;mask-image:linear-gradient(to bottom,#000 76%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 76%,transparent 100%)}
+#portrait.photo-ready #portraitPhoto{visibility:visible}
